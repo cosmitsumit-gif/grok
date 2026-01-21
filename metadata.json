@@ -1,0 +1,8 @@
+{
+  "name": "AuraStudio - AI Creation Suite",
+  "description": "A high-end platform for generating images, videos, and speech using the latest Gemini models. Inspired by cutting-edge tools like Google Whisk and Grok.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
